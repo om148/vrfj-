@@ -1,0 +1,387 @@
+/* d:\MAJOR MINOR PRO\VRFJ new\VRFJ\frontend\src\styles\pages\Orders.css */
+.orders-wrapper {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: 'Outfit', sans-serif;
+}
+
+.orders-wrapper h2 {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: #1a1a1a;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.no-orders-msg {
+  text-align: center;
+  padding: 100px 20px;
+  background: #f8f9fa;
+  border: 1px dashed #ddd;
+  color: #888;
+  font-weight: 600;
+}
+
+.orders-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.order-card-modern {
+  background: #fff;
+  border: 1px solid #eee;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+  transition: all 0.3s ease;
+}
+
+.order-card-modern:hover {
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+  transform: translateY(-5px);
+}
+
+.order-card-header {
+  padding: 25px 30px;
+  border-bottom: 1px solid #f5f5f5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fafafa;
+}
+
+.order-header-main {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.order-number {
+  font-weight: 900;
+  font-size: 1.1rem;
+  color: #c5a059;
+  letter-spacing: 1px;
+}
+
+.status-badge-modern {
+  padding: 6px 14px;
+  font-size: 11px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.status-badge-modern.pending { background: #fff7ed; color: #c2410c; }
+.status-badge-modern.processing { background: #eff6ff; color: #1d4ed8; }
+.status-badge-modern.shipped { background: #faf5ff; color: #7e22ce; }
+.status-badge-modern.delivered { background: #f0fdf4; color: #15803d; }
+.status-badge-modern.cancelled { background: #fef2f2; color: #b91c1c; }
+
+.order-header-meta {
+  display: flex;
+  gap: 30px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #666;
+}
+
+.order-header-meta span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.order-card-body {
+  padding: 30px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 40px;
+}
+
+.order-items-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.preview-item {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.preview-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  background: #f8f8f8;
+  border: 1px solid #eee;
+}
+
+.preview-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.item-name {
+  font-weight: 800;
+  color: #1a1a1a;
+  font-size: 1.05rem;
+}
+
+.item-qty {
+  font-size: 0.9rem;
+  color: #888;
+  font-weight: 600;
+}
+
+.order-delivery-info {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  background: #fcfcfc;
+  padding: 25px;
+  border-left: 1px solid #eee;
+}
+
+.info-section h4 {
+  font-size: 0.75rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: #aaa;
+  margin-bottom: 12px;
+  letter-spacing: 1.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.info-section p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #444;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.delivery-date-highlight {
+  font-size: 1.4rem !important;
+  color: #000 !important;
+  font-weight: 900 !important;
+  letter-spacing: -0.5px;
+}
+
+.order-card-actions {
+  padding: 20px 30px;
+  background: #fff;
+  border-top: 1px solid #f5f5f5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn-view-invoice {
+  background: #000;
+  color: #fff;
+  padding: 12px 30px;
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s;
+}
+
+.btn-view-invoice:hover {
+  background: #333;
+  transform: translateY(-2px);
+}
+
+.secondary-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.secondary-actions button {
+  padding: 10px 20px;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  cursor: pointer;
+  background: none;
+  border: 1px solid #ddd;
+  color: #666;
+  transition: all 0.3s;
+}
+
+.secondary-actions button:hover {
+  border-color: #000;
+  color: #000;
+  background: #f9f9f9;
+}
+
+/* SQUARE INVOICE PREVIEW MODAL - Mobile style narrow */
+.invoice-preview-modal {
+  background: white;
+  width: 500px;
+  max-width: 95vw;
+  border-radius: 0;
+  border: 4px solid #000;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 15px 15px 0 rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  max-height: 90vh; 
+  font-family: 'Outfit', sans-serif;
+  color: #1a1a1a;
+}
+
+.invoice-content-box {
+  padding: 30px;
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.invoice-brand {
+  text-align: center;
+  border-bottom: 2px solid #000;
+  padding-bottom: 15px;
+}
+
+.invoice-brand h2 {
+  font-size: 2rem !important;
+  font-weight: 900;
+  margin: 0 !important;
+  color: #000;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.invoice-info-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+  font-size: 0.9rem;
+}
+
+.info-col strong {
+  display: block;
+  text-transform: uppercase;
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #888;
+  margin-bottom: 4px;
+}
+
+.info-col p {
+  font-weight: 800;
+  margin: 0;
+  color: #000;
+  font-size: 14px;
+}
+
+.invoice-items-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.invoice-items-table th {
+  background: #000 !important;
+  color: #c5a059 !important; /* Industrial Gold */
+  padding: 12px 10px;
+  font-size: 10px;
+  font-weight: 950;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.invoice-items-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #eee;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.inv-thumb {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border: 1px solid #eee;
+}
+
+.invoice-footer {
+  margin-top: 20px;
+  border-top: 2px solid #000;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.final-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.final-total span {
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 12px;
+  color: #888;
+}
+
+.final-total strong {
+  font-size: 28px;
+  font-weight: 950;
+  color: #c5a059;
+  letter-spacing: -1px;
+}
+
+.thank-you-msg {
+  color: #aaa;
+  font-style: italic;
+  font-size: 11px;
+  margin: 0;
+  text-align: center;
+}
+
+.invoice-preview-modal .modal-buttons {
+  padding: 15px;
+  background: #f9f9f9;
+  border-top: 1px solid #eee;
+  display: flex;
+  gap: 10px;
+}
+
+.invoke-bill-btn {
+  background: #000;
+  color: #fff;
+  width: 100%;
+  padding: 12px;
+  font-weight: 900;
+}
+
+@media (max-width: 768px) {
+  .order-card-body {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .order-delivery-info {
+    border-left: none;
+    border-top: 1px solid #eee;
+  }
+}

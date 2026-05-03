@@ -1,0 +1,219 @@
+/* frontend/src/pages/auth/login.css */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fdfdfd;
+  font-family: 'Outfit', sans-serif;
+  padding: 20px;
+}
+
+.login-card {
+  position: relative;
+  z-index: 2;
+  background: #ffffff;
+  padding: 35px 40px;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 0;
+  box-shadow: 10px 10px 40px rgba(0, 0, 0, 0.1);
+  border: 1px solid #222222;
+  text-align: center;
+}
+
+.login-card h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #0a0a0a;
+  font-size: 2.2rem;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.input-group {
+  position: relative;
+  width: 100%;
+  margin: 8px 0;
+}
+
+.input-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888888;
+  font-size: 18px;
+  pointer-events: none;
+  transition: all 0.3s;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 14px 16px 14px 44px; /* Space for icon */
+  border-radius: 0;
+  border: 1px solid #cccccc;
+  outline: none;
+  font-size: 1rem;
+  transition: all 0.3s;
+  background: #ffffff;
+  color: #0a0a0a;
+  box-sizing: border-box;
+  font-family: 'Outfit', sans-serif;
+}
+
+.login-card input:focus {
+  border-color: var(--primary-color);
+  background: #ffffff;
+}
+
+.input-group:focus-within .input-icon {
+  color: var(--primary-color);
+}
+
+.login-btn {
+  width: 100%;
+  padding: 16px;
+  margin-top: 25px;
+  background: #0a0a0a;
+  border: none;
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 0;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.login-btn:hover {
+  background: var(--primary-dark);
+  color: #ffffff;
+}
+
+.login-card button:active {
+  transform: scale(0.98);
+}
+
+.error {
+  color: #e53e3e;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+  background: #fed7d7;
+  border: 1px solid #fc8181;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.login-alert {
+  margin: 0 0 18px;
+  padding: 8px 10px;
+  border: 1px solid var(--primary-color);
+  background: var(--primary-light);
+  color: var(--primary-color);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* CAPTCHA */
+.captcha-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9f4f4;
+  padding: 12px 20px;
+  border-radius: 0;
+  margin-top: 15px;
+  border: 1px solid #333333;
+}
+
+.captcha-text {
+  font-weight: 700;
+  letter-spacing: 6px;
+  font-size: 1.4rem;
+  color: var(--primary-color);
+  user-select: none;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.refresh-btn {
+  background: var(--primary-light);
+  border: 1px solid var(--border-accent);
+  cursor: pointer;
+  font-size: 1.2rem;
+  color: var(--primary-color) !important;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  margin-left: 10px;
+}
+
+.refresh-btn svg {
+  stroke-width: 2.5; /* Make the icon slightly bolder */
+}
+
+.refresh-btn:hover {
+  background: var(--primary-color) !important;
+  color: #424040 !important;
+  transform: rotate(180deg);
+  border-color: var(--primary-color);
+  box-shadow: 0 4px 12px rgba(166, 31, 77, 0.2);
+}
+
+.refresh-btn:hover svg {
+  color: #ffffff !important;
+}
+
+.captcha-input {
+  padding: 14px 16px !important;
+  text-align: center;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+/* Register link */
+.login-card p {
+  margin-top: 30px;
+  font-size: 1rem;
+  color: #666666;
+}
+
+.login-card a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  transition: all 0.3s;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid transparent;
+}
+
+.login-card a:hover {
+  color: #0a0a0a;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}

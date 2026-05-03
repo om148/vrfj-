@@ -1,0 +1,35 @@
+.admin-layout {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #fdfdfd;
+}
+
+.admin-main {
+  margin-left: 300px; /* Aligned with wider sidebar */
+  margin-top: 72px;  /* Aligned with new navbar height */
+  flex: 1;
+  height: calc(100vh - 72px);
+  overflow-y: auto; /* ENABLE SCROLL */
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background-color: #fdfdfd;
+}
+
+.admin-content-wrapper {
+  width: 100%;
+  padding: 20px 30px;
+}
+
+.admin-layout.sidebar-collapsed .admin-main {
+  margin-left: 80px;
+}
+
+@media (max-width: 768px) {
+  .admin-main {
+    margin-left: 0; /* Sidebar is collapsed on mobile */
+    margin-top: 60px;
+    height: calc(100vh - 60px);
+  }
+}

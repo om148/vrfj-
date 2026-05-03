@@ -1,0 +1,315 @@
+/* Payment - White & Pink Maroon Theme */
+.admin-page {
+  padding: 30px;
+  background: var(--admin-bg);
+  min-height: 100vh;
+  font-family: 'Outfit', sans-serif;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  border-bottom: 2px solid rgba(166,31,77,0.2);
+  padding-bottom: 18px;
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.header-icon {
+  font-size: 22px;
+  color: #A61F4D;
+}
+
+.page-header h1 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin: 0;
+  color: #A61F4D;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.header-stats-row {
+  display: flex;
+  gap: 16px;
+}
+
+.stat-pilled {
+  background: var(--panel-bg);
+  border: 1px solid rgba(166,31,77,0.15);
+  padding: 10px 18px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 8px rgba(166,31,77,0.05);
+  border-left: 3px solid #A61F4D;
+}
+
+.stat-pilled span:first-child {
+  font-size: 10px;
+  font-weight: 800;
+  color: #A61F4D;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.stat-pilled span:last-child {
+  font-size: 16px;
+  font-weight: 800;
+  color: #A61F4D;
+}
+
+/* FILTER BAR */
+.filter-bar-payment-advanced {
+  background: #ffffff;
+  padding: 18px 22px;
+  border: 1px solid #eeeeee;
+  border-radius: 10px;
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: 0 2px 10px rgba(166,31,77,0.04);
+}
+
+.filter-row-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.filter-row-bottom {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding-top: 12px;
+  border-top: 1px solid #f5f5f5;
+}
+
+.filter-input-wrap {
+  display: flex;
+  align-items: center;
+  flex: 2;
+  position: relative;
+}
+
+.search-ico {
+  position: absolute;
+  left: 14px;
+  color: #A61F4D;
+  z-index: 5;
+}
+
+.filter-input-wrap input {
+  width: 100%;
+  padding: 10px 14px 10px 42px;
+  border: 1px solid #eeeeee;
+  border-radius: 8px;
+  outline: none;
+  background: #fbfbfb;
+  color: #111111;
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.filter-input-wrap input:focus {
+  border-color: #A61F4D;
+  box-shadow: 0 0 0 3px rgba(166,31,77,0.08);
+}
+
+.filter-row-top select {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #eeeeee;
+  border-radius: 8px;
+  outline: none;
+  background: #fbfbfb;
+  color: #000000;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-family: 'Outfit', sans-serif;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.filter-row-top select:focus {
+  border-color: #A61F4D;
+  box-shadow: 0 0 0 3px rgba(166,31,77,0.08);
+}
+
+.date-input-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.date-input-group label {
+  font-size: 10px;
+  font-weight: 800;
+  color: #A61F4D;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.date-input-group input {
+  padding: 8px 12px;
+  border: 1px solid #eeeeee;
+  border-radius: 8px;
+  background: #fbfbfb;
+  color: #111111;
+  font-family: 'Outfit', sans-serif;
+  font-size: 12px;
+  outline: none;
+}
+
+.btn-reset-light {
+  background: #fdf2f5;
+  border: 1px solid rgba(166,31,77,0.2);
+  color: #A61F4D;
+  padding: 8px 16px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-radius: 8px;
+}
+
+.btn-reset-light:hover {
+  background: #A61F4D;
+  color: #ffffff;
+  border-color: #A61F4D;
+}
+
+.results-count-alt {
+  margin-left: auto;
+  font-size: 11px;
+  font-weight: 700;
+  color: #A61F4D;
+  opacity: 0.8;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* TABLE */
+.payment-list {
+  background: var(--panel-bg);
+  border: 1px solid #eeeeee;
+  box-shadow: 0 4px 20px rgba(166,31,77,0.06);
+  overflow-x: auto;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table th {
+  background: #fff8fa;
+  padding: 14px 18px;
+  text-align: left;
+  font-size: 10px;
+  font-weight: 800;
+  color: #A61F4D;
+  text-transform: uppercase;
+  border-bottom: 2px solid #eeeeee;
+  letter-spacing: 0.12em;
+}
+
+.admin-table td {
+  padding: 16px 18px;
+  border-bottom: 1px solid #f5f5f5;
+  color: var(--text-main);
+}
+
+.admin-table tbody tr:hover { background: #fff8fa; }
+
+.avatar-small {
+  width: 28px;
+  height: 28px;
+  background: #A61F4D;
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.status-badge.completed {
+  background: #dcfce7;
+  color: #15803d;
+  padding: 3px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 20px;
+}
+
+.status-badge.pending {
+  background: #fef9c3;
+  color: #854d0e;
+  padding: 3px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 20px;
+}
+
+.cash {
+  color: #A61F4D !important;
+  font-size: 1.05rem !important;
+  font-weight: 800 !important;
+}
+
+.p-id { font-weight: 700; color: #A61F4D; text-transform: uppercase; font-size: 12px; }
+.p-ord-id { color: var(--text-muted); font-size: 10px; font-weight: 600; }
+.p-user-flex { display: flex; align-items: center; gap: 10px; }
+.p-username { font-weight: 700; color: var(--text-main); font-size: 13px; }
+.p-amount { font-weight: 800; font-size: 14px; color: #A61F4D; }
+
+.p-method-pill {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  text-transform: uppercase;
+  font-size: 10px;
+  font-weight: 700;
+  color: #A61F4D;
+  background: #fdf2f5;
+  padding: 3px 10px;
+  border: 1px solid rgba(166,31,77,0.2);
+  border-radius: 20px;
+  width: fit-content;
+}
+
+.btn-download {
+  background: #A61F4D;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 12px rgba(166,31,77,0.22);
+}
+
+.btn-download:hover {
+  background: #80183b;
+  transform: translateY(-2px);
+}

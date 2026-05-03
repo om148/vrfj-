@@ -1,0 +1,305 @@
+/* ContactMessages - White & Pink Maroon Theme */
+
+.msg-count-badge {
+  background: var(--primary, #A61F4D);
+  color: #fff;
+  padding: 5px 16px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-radius: 20px;
+}
+
+.empty-contacts {
+  padding: 80px 20px;
+  text-align: center;
+  color: #bbb;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.empty-contacts p {
+  font-size: 15px;
+  font-weight: 600;
+  color: #aaa;
+}
+
+.date-cell  { white-space: nowrap; font-size: 12px; color: #888; font-weight: 600; }
+.name-cell  { display: flex; align-items: center; gap: 8px; font-weight: 700; color: #111; white-space: nowrap; }
+.phone-cell { display: flex; align-items: center; gap: 6px; font-size: 13px; color: #555; }
+.email-cell { font-size: 13px; color: #A61F4D; font-weight: 600; }
+.subject-cell { font-weight: 700; white-space: nowrap; max-width: 160px; overflow: hidden; text-overflow: ellipsis; }
+.msg-cell { max-width: 240px; }
+
+.msg-text {
+  font-size: 13px;
+  font-weight: 500;
+  color: #444;
+  line-height: 1.5;
+  max-height: 60px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.admin-reply-preview {
+  margin-top: 10px;
+  padding: 10px 14px;
+  background: #f0fdf4;
+  border-left: 3px solid #15803d;
+  border-radius: 0 6px 6px 0;
+  font-size: 12px;
+  color: #166534;
+}
+
+.reply-label {
+  display: block;
+  font-size: 9px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #15803d;
+  margin-bottom: 4px;
+}
+
+.unread-row td {
+  background: #fff8fa !important;
+}
+
+.actions-cell { min-width: 140px; }
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.action-icon-btn {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.action-icon-btn svg {
+  font-size: 20px;
+  display: block;
+}
+
+.action-icon-btn.reply  { background: #A61F4D; color: #ffffff; }
+.action-icon-btn.read   { background: #15803d; color: #ffffff; }
+.action-icon-btn.danger { background: #dc2626; color: #ffffff; }
+
+.action-icon-btn.reply:hover  { background: #80183b; transform: translateY(-2px); box-shadow: 0 4px 10px rgba(166,31,77,0.3); }
+.action-icon-btn.read:hover   { background: #14532d; transform: translateY(-2px); }
+.action-icon-btn.danger:hover { background: #991b1b; transform: translateY(-2px); }
+
+/* MODAL SYSTEM */
+.cm-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(17, 17, 17, 0.5);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  animation: cmFadeIn 0.2s ease;
+}
+
+@keyframes cmFadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.cm-modal {
+  background: #ffffff;
+  width: 100%;
+  max-width: 500px;
+  border: 1px solid rgba(166,31,77,0.2);
+  border-radius: 14px;
+  box-shadow: 0 20px 60px rgba(166,31,77,0.14);
+  padding: 36px;
+  animation: cmSlideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cm-modal-sm {
+  max-width: 360px;
+  text-align: center;
+}
+
+@keyframes cmSlideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+.cm-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.cm-modal-header h2 {
+  font-size: 18px;
+  font-weight: 800;
+  color: #A61F4D;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0;
+}
+
+.cm-close-btn {
+  background: #f5f5f5;
+  border: 1px solid #eeeeee;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 16px;
+  color: #666;
+  transition: all 0.2s;
+}
+
+.cm-close-btn:hover {
+  background: #dc2626;
+  color: #fff;
+  border-color: #dc2626;
+}
+
+.quoted-msg {
+  background: #fff8fa;
+  border-left: 3px solid #A61F4D;
+  border-radius: 0 8px 8px 0;
+  padding: 14px 18px;
+  font-size: 13px;
+  font-style: italic;
+  color: #555;
+  line-height: 1.6;
+}
+
+.form-group label {
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #A61F4D;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.form-group textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #eeeeee;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: 'Outfit', sans-serif;
+  resize: vertical;
+  outline: none;
+  color: #111;
+  background: #fbfbfb;
+  transition: border-color 0.2s;
+}
+
+.form-group textarea:focus {
+  border-color: #A61F4D;
+  box-shadow: 0 0 0 3px rgba(166,31,77,0.08);
+}
+
+.cm-modal-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+  justify-content: flex-end;
+}
+
+.cm-btn-send {
+  background: #A61F4D;
+  color: #fff;
+  padding: 11px 28px;
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 12px rgba(166,31,77,0.22);
+}
+
+.cm-btn-send:hover { background: #80183b; transform: translateY(-1px); }
+
+.cm-btn-danger {
+  background: #dc2626;
+  color: #fff;
+  padding: 11px 28px;
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.cm-btn-danger:hover { background: #b91c1c; }
+
+.cm-btn-cancel {
+  background: none;
+  color: #666;
+  padding: 11px 22px;
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border: 1px solid #eeeeee;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.cm-btn-cancel:hover { border-color: #aaa; color: #111; }
+
+.cm-delete-icon {
+  font-size: 40px;
+  color: #dc2626;
+  margin-bottom: 18px;
+  display: flex;
+  justify-content: center;
+}
+
+.cm-modal-sm h3 {
+  font-size: 18px;
+  font-weight: 800;
+  color: #111;
+  margin: 0 0 10px;
+}
+
+.cm-modal-sm p {
+  font-size: 13px;
+  color: #777;
+  margin: 0;
+}
+
+.cm-modal-sm .cm-modal-actions {
+  justify-content: center;
+}

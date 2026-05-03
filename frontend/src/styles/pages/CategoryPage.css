@@ -1,0 +1,87 @@
+/* frontend/src/pages/user/CategoryPage.css - Clean Jewelry Aesthetic */
+.category-page-container {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  min-height: 100vh;
+}
+
+.category-breadcrumbs {
+  padding: 20px 40px;
+  font-size: 0.8rem;
+  color: #888;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.category-breadcrumbs a {
+  color: #888;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.category-breadcrumbs a:hover {
+  color: #111;
+}
+
+.breadcrumb-arrow {
+  color: #ccc;
+  font-size: 0.7rem;
+}
+
+.breadcrumb-current {
+  color: #111;
+  font-weight: 500;
+}
+
+.category-header-clean {
+  padding: 0 40px 40px 40px;
+  background: #ffffff;
+}
+
+.category-title-container h1 {
+  font-size: 2.5rem;
+  color: #1a1a1a;
+  margin: 0 0 8px 0;
+  font-weight: 400;
+  font-family: 'Playfair Display', serif;
+}
+
+.designer-tag {
+  font-size: 0.95rem;
+  color: #666;
+  margin: 0;
+}
+
+.category-content {
+  display: flex;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 40px;
+  gap: 40px;
+  width: 100%;
+}
+
+.products-area {
+  flex: 1;
+}
+
+.products-area.full-width {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .category-breadcrumbs {
+    padding: 15px 20px;
+  }
+  
+  .category-header-clean {
+    padding: 0 20px 30px 20px;
+  }
+  
+  .category-title-container h1 {
+    font-size: 1.8rem;
+  }
+}

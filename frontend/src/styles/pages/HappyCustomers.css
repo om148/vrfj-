@@ -1,0 +1,240 @@
+/* frontend/src/styles/pages/HappyCustomers.css - Premium Jewelry Theme */
+.happy-customers-container {
+  max-width: 1400px;
+  margin: 60px auto;
+  padding: 0 40px;
+}
+
+.customers-header {
+  text-align: center;
+  margin-bottom: 80px;
+  background: var(--bg-soft);
+  padding: 100px 40px;
+  border-radius: 8px;
+}
+
+.customers-header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 4rem;
+  color: var(--text-main);
+  margin-bottom: 20px;
+}
+
+.customers-header p {
+  font-size: 1.2rem;
+  color: var(--text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.feedback-content {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 80px;
+}
+
+.reviews-section h2, .submit-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  color: var(--text-main);
+  margin-bottom: 40px;
+  border-bottom: 1px solid var(--border-light);
+  padding-bottom: 15px;
+}
+
+/* Review Cards */
+.reviews-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.review-card {
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  border: 1px solid var(--border-light);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.review-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.03);
+  border-color: var(--primary-color);
+}
+
+.reviewer-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 5px;
+}
+
+.review-rating {
+  margin-bottom: 15px;
+}
+
+.star {
+  font-size: 1.1rem;
+  margin-right: 3px;
+}
+
+.star.filled {
+  color: #fbbf24;
+}
+
+.star.empty {
+  color: var(--border-light);
+}
+
+.review-date {
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  margin-bottom: 20px;
+  display: block;
+}
+
+.review-comment {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--text-muted);
+  font-style: italic;
+  margin-bottom: 25px;
+}
+
+.reviewed-product-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: var(--bg-soft);
+  padding: 15px;
+  border-radius: 4px;
+}
+
+.reviewed-product-thumbnail {
+  width: 50px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.reviewed-product-name {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--text-main);
+}
+
+.admin-reply-box {
+  margin-top: 30px;
+  padding: 25px;
+  background: white;
+  border-left: 4px solid var(--primary-color);
+  border-radius: 0 4px 4px 0;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+}
+
+.admin-reply-header {
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+  letter-spacing: 0.1em;
+}
+
+/* Write a Review Section */
+.submit-section {
+  position: sticky;
+  top: 120px;
+  height: fit-content;
+}
+
+.feedback-form-card {
+  background: white;
+  padding: 50px;
+  border-radius: 8px;
+  border: 1px solid var(--border-light);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+}
+
+.form-group {
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+  letter-spacing: 0.05em;
+}
+
+.form-group input, .form-group textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid var(--border-light);
+  border-radius: 4px;
+  background: var(--bg-soft);
+  font-family: 'Outfit', sans-serif;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  background: white;
+}
+
+.rating-selector {
+  display: flex;
+  gap: 10px;
+}
+
+.star-select {
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.star-select.active {
+  color: #fbbf24;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 18px;
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(166, 31, 77, 0.2);
+}
+
+@media (max-width: 1024px) {
+  .feedback-content { grid-template-columns: 1fr; gap: 60px; }
+  .submit-section { position: static; }
+}
+
+@media (max-width: 768px) {
+  .happy-customers-container { padding: 0 20px; }
+  .customers-header h1 { font-size: 2.8rem; }
+  .feedback-form-card { padding: 30px; }
+}

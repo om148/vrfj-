@@ -1,0 +1,328 @@
+/* frontend/src/styles/pages/ContactUs.css - Premium Jewelry Theme */
+.contact-page {
+  background: white;
+  min-height: 100vh;
+}
+
+/* ── Hero ────────────────────────────────── */
+.contact-hero {
+  background: var(--bg-soft);
+  padding: 120px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-eyebrow {
+  display: block;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+  font-size: 0.85rem;
+}
+
+.contact-hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 4rem;
+  color: var(--text-main);
+  margin-bottom: 25px;
+  line-height: 1.1;
+}
+
+.contact-hero p {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* ── Info Cards ──────────────────────────── */
+.contact-info-section {
+  padding: 80px 40px;
+  background: white;
+}
+
+.info-cards-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.info-card {
+  padding: 40px 30px;
+  background: white;
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  text-align: center;
+  transition: all 0.4s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+  border-color: var(--primary-color);
+}
+
+.info-card-icon {
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+.info-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  color: var(--text-main);
+  margin-bottom: 10px;
+}
+
+.info-card p {
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 5px;
+}
+
+.info-card-sub {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* ── Form + Map ──────────────────────────── */
+.contact-form-map-section {
+  padding: 100px 40px;
+  background: var(--bg-soft);
+}
+
+.contact-form-map-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+.contact-form-box {
+  background: white;
+  padding: 60px;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+}
+
+.contact-form-box h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  color: var(--text-main);
+  margin-bottom: 15px;
+}
+
+.form-desc {
+  color: var(--text-muted);
+  margin-bottom: 40px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.form-group label span { color: var(--primary-color); }
+
+.form-group input, .form-group textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid var(--border-light);
+  border-radius: 4px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.95rem;
+  background: var(--bg-soft);
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  background: white;
+}
+
+.contact-submit-btn {
+  width: 100%;
+  padding: 18px;
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.contact-submit-btn:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(166, 31, 77, 0.2);
+}
+
+/* Map Panel */
+.contact-map-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.map-header h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  color: var(--text-main);
+  margin-bottom: 10px;
+}
+
+.map-visual {
+  flex: 1;
+  background: var(--border-light);
+  border-radius: 8px;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-image: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)), url('https://images.unsplash.com/photo-1524666643752-b381eb00effb?auto=format&fit=crop&q=80');
+  background-size: cover;
+}
+
+.map-placeholder {
+  text-align: center;
+}
+
+.map-pin-icon {
+  font-size: 3rem;
+  color: var(--primary-color);
+  margin-bottom: 15px;
+}
+
+.quick-links {
+  display: flex;
+  gap: 20px;
+}
+
+.quick-link-btn {
+  flex: 1;
+  padding: 18px;
+  background: white;
+  border: 1px solid var(--border-light);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.quick-link-btn:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+/* History Chat Bubble */
+.history-chat-bubble {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+}
+
+/* FAQ Section */
+.faq-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 100px 40px;
+  text-align: center;
+}
+
+.faq-inner h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: var(--text-main);
+  margin-bottom: 50px;
+}
+
+.faq-list {
+  text-align: left;
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--border-light);
+}
+
+.faq-question {
+  width: 100%;
+  padding: 25px 0;
+  background: none;
+  border: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-main);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.faq-question:hover { color: var(--primary-color); }
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.faq-item.open .faq-answer {
+  max-height: 200px;
+  padding-bottom: 25px;
+}
+
+.faq-answer p {
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+@media (max-width: 1024px) {
+  .info-cards-row { grid-template-columns: repeat(2, 1fr); }
+  .contact-form-map-inner { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .contact-hero h1 { font-size: 2.8rem; }
+  .info-cards-row { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+}
+

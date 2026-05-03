@@ -1,0 +1,210 @@
+/* frontend/src/pages/auth/register.css */
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fdfdfd;
+  font-family: 'Outfit', sans-serif;
+  padding: 40px 20px;
+}
+
+.register-card {
+  position: relative;
+  z-index: 2;
+  background: #ffffff;
+  padding: 30px 40px;
+  width: 100%;
+  max-width: 520px;
+  border-radius: 0;
+  box-shadow: 10px 10px 40px rgba(0, 0, 0, 0.1);
+  border: 1px solid #222222;
+  text-align: center;
+}
+
+.register-card h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #0a0a0a;
+  font-size: 2.2rem;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.input-group {
+  position: relative;
+  width: 100%;
+  margin: 8px 0;
+}
+
+.input-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888888;
+  font-size: 18px;
+  pointer-events: none;
+  transition: all 0.3s;
+}
+
+.register-card input {
+  width: 100%;
+  padding: 14px 16px 14px 44px; /* Space for icon */
+  border-radius: 0;
+  border: 1px solid #cccccc;
+  outline: none;
+  font-size: 1rem;
+  transition: all 0.3s;
+  background: #ffffff;
+  color: #0a0a0a;
+  box-sizing: border-box;
+  font-family: 'Outfit', sans-serif;
+}
+
+.register-card input:focus {
+  border-color: var(--primary-color);
+  background: #ffffff;
+}
+
+.input-group:focus-within .input-icon {
+  color: var(--primary-color);
+}
+
+.otp-input {
+  padding: 14px 16px !important;
+  text-align: center;
+  letter-spacing: 4px;
+  font-weight: 700;
+  font-size: 1.2rem !important;
+}
+
+.register-btn {
+  width: 100%;
+  padding: 16px;
+  margin-top: 25px;
+  background: #0a0a0a;
+  border: none;
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 0;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.register-btn:hover:not(:disabled) {
+  background: var(--primary-dark);
+  color: #ffffff;
+}
+
+.register-btn:disabled {
+  background: #cbd5e1;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.error {
+  color: #e53e3e;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+  background: #fed7d7;
+  border: 1px solid #fc8181;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.success {
+  color: #38a169;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+  background: #c6f6d5;
+  border: 1px solid #9ae6b4;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.auth-footer {
+  margin-top: 30px;
+  font-size: 1rem;
+  color: #666666 !important;
+}
+
+.register-card a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  transition: all 0.3s;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid transparent;
+}
+
+.register-card a:hover {
+  color: #0a0a0a;
+  text-decoration: none;
+}
+
+.otp-desc {
+  color: #666666;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.resend-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn-link {
+  background: none !important;
+  border: none !important;
+  color: var(--primary-color) !important;
+  font-size: 0.95rem !important;
+  font-weight: 600 !important;
+  cursor: pointer;
+  padding: 5px !important;
+  box-shadow: none !important;
+  width: auto !important;
+  margin: 0 auto !important;
+  transition: color 0.3s;
+}
+
+.btn-link:hover {
+  color: var(--primary-dark) !important;
+}
+
+.btn-link.secondary {
+  color: #666666 !important;
+}
+
+.btn-link:disabled {
+  color: #cccccc !important;
+  cursor: not-allowed;
+  text-decoration: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}

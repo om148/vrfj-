@@ -1,0 +1,6 @@
+{
+  "watch": ["server.js", ".env"],
+  "ext": "js,mjs,json,env",
+  "ignore": ["node_modules/", "utils/backup.js"],
+  "delay": "2500"
+}

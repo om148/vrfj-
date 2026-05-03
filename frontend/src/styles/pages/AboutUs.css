@@ -1,0 +1,321 @@
+/* frontend/src/styles/pages/AboutUs.css - Premium Jewelry Theme */
+.about-page {
+  background: white;
+  min-height: 100vh;
+}
+
+.section-eyebrow {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--primary-color);
+  margin-bottom: 15px;
+}
+
+/* ── HERO ──────────────────────────────────────────── */
+.about-hero {
+  background: var(--bg-soft);
+  padding: 140px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 4.5rem;
+  color: var(--text-main);
+  margin-bottom: 25px;
+  line-height: 1.1;
+}
+
+.about-hero p {
+  font-size: 1.2rem;
+  color: var(--text-muted);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* ── STATS BAR ─────────────────────────────────────── */
+.about-stats-bar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: white;
+  border-bottom: 1px solid var(--border-light);
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.about-stat {
+  text-align: center;
+  padding: 60px 20px;
+  border-right: 1px solid var(--border-light);
+  transition: all 0.3s ease;
+}
+
+.about-stat:last-child { border-right: none; }
+
+.about-stat h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+.about-stat p {
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+
+/* ── STORY SECTION ─────────────────────────────────── */
+.about-story-section {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 120px 40px;
+}
+
+.about-story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.story-card-main {
+  background: var(--text-main);
+  padding: 80px 40px;
+  text-align: center;
+  border-radius: 8px;
+  color: white;
+}
+
+.story-card-main h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+.about-story-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: var(--text-main);
+  margin-bottom: 30px;
+  line-height: 1.2;
+}
+
+.about-story-content p {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.story-highlight {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: var(--bg-soft);
+  padding: 20px 25px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+
+.story-highlight:hover {
+  transform: translateX(10px);
+  background: white;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* ── VALUES ────────────────────────────────────────── */
+.about-values-section {
+  background: var(--bg-soft);
+  padding: 120px 40px;
+}
+
+.about-values-inner { max-width: 1400px; margin: 0 auto; }
+
+.about-values-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.about-values-header h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: var(--text-main);
+}
+
+.about-values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.value-card {
+  background: white;
+  padding: 50px 30px;
+  border-radius: 8px;
+  text-align: center;
+  transition: all 0.4s ease;
+  border: 1px solid var(--border-light);
+}
+
+.value-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--primary-color);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+}
+
+.value-card-icon {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 25px;
+  display: inline-block;
+}
+
+.value-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  color: var(--text-main);
+  margin-bottom: 15px;
+}
+
+.value-card p {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* ── TEAM ──────────────────────────────────────────── */
+.about-team-section {
+  padding: 120px 40px;
+  background: white;
+}
+
+.about-team-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-team-inner h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: var(--text-main);
+  margin-bottom: 60px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.team-card {
+  padding: 40px 20px;
+  transition: all 0.3s ease;
+}
+
+.team-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: 0 auto 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  background: var(--bg-soft);
+}
+
+.team-card h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  color: var(--text-main);
+  margin-bottom: 5px;
+}
+
+.team-role {
+  color: var(--primary-color);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+}
+
+/* ── CONTACT STRIP ─────────────────────────────────── */
+.about-contact-strip {
+  background: var(--text-main);
+  padding: 100px 40px;
+  text-align: center;
+  color: white;
+}
+
+.about-contact-strip h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  margin-bottom: 50px;
+}
+
+.contact-strip-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.contact-strip-card {
+  flex: 1;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 30px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  text-decoration: none;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.contact-strip-card:hover {
+  background: rgba(255,255,255,0.1);
+  border-color: var(--primary-color);
+}
+
+.contact-strip-card svg {
+  font-size: 2rem;
+  color: var(--primary-color);
+}
+
+.contact-strip-card strong {
+  display: block;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 5px;
+  color: var(--primary-color);
+}
+
+@media (max-width: 1024px) {
+  .about-stats-bar { grid-template-columns: repeat(2, 1fr); }
+  .about-story-grid { grid-template-columns: 1fr; }
+  .about-values-grid { grid-template-columns: repeat(2, 1fr); }
+  .team-grid { grid-template-columns: repeat(2, 1fr); }
+  .contact-strip-cards { flex-direction: column; }
+}
+
+@media (max-width: 768px) {
+  .about-hero h1 { font-size: 3rem; }
+  .about-stats-bar { grid-template-columns: 1fr; }
+  .about-stat { border-right: none; border-bottom: 1px solid var(--border-light); }
+}
